@@ -1,4 +1,4 @@
-# ProofLoop
+<img width="635" height="1030" alt="image" src="https://github.com/user-attachments/assets/b944f885-a3c7-452c-bdae-f5234a77e03b" /># ProofLoop
 
 **Because promises shouldn’t disappear.**
 
@@ -23,17 +23,11 @@ A merchant promises a **₹4,999** refund. A later email approves **₹3,999**, 
 
 ## Screenshots
 
-| Landing page | Case comparison |
-| --- | --- |
-| *<img width="1865" height="1037" alt="image" src="https://github.com/user-attachments/assets/e65d8eb0-f50a-448d-9c37-4cad87cbe3df" />
-* | *<img width="1902" height="1017" alt="image" src="https://github.com/user-attachments/assets/c052e9c4-267b-488b-8788-55b9d9c0d589" />
-.* |
-
-| Promise Replay | Mobile overview |
-| --- | --- |
-| *<img width="1892" height="1035" alt="image" src="https://github.com/user-attachments/assets/9e478cb1-caa0-4b5d-b4e5-0ca59170cb40" />
-* | *<img width="635" height="1030" alt="image" src="https://github.com/user-attachments/assets/b20cf0fb-4669-4fe0-9a51-e8101590559a" />
-.* |
+| Landing Page | Case Comparison |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/e65d8eb0-f50a-448d-9c37-4cad87cbe3df" width="100%" alt="Landing Page" /> | <img src="https://github.com/user-attachments/assets/c052e9c4-267b-488b-8788-55b9d9c0d589" width="100%" alt="Case Comparison" /> |
+| **Promise Replay** | **Mobile Overview** |
+| <img src="https://github.com/user-attachments/assets/9e478cb1-caa0-4b5d-b4e5-0ca59170cb40" width="100%" alt="Promise Replay" /> | <img src="https://github.com/user-attachments/assets/b20cf0fb-4669-4fe0-9a51-e8101590559a" width="55%" alt="Mobile Overview" /> |
 
 <!-- Replace the placeholders with Markdown images stored in docs/screenshots/. Include descriptive alt text for each image. -->
 
