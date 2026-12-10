@@ -1,0 +1,9 @@
+# Bug fixes and verified resolutions
+
+| Issue observed | Diagnosis and action | Evidence after the change |
+| --- | --- | --- |
+| Vitest attempted to execute the Playwright suite. | The default discovery included the browser spec. Codex scoped Vitest to `tests/**/*.test.ts`. | The fresh Vitest run found two files and passed all 10 tests. [Config](../vitest.config.ts) |
+| Two browser interactions failed against an older running server. | The comparison and file-upload actions timed out in that run. Codex rebuilt the app, made the browser test port configurable and used a fresh server for re-verification. The record supports a successful clean rerun; it does not prove the exact stale-server mechanism. | The fresh test suite passed the comparison and upload tests. [Playwright config](../playwright.config.ts) · [Results](TEST_RESULTS.md) |
+| Sign-in showed a Supabase configuration notice. | During diagnosis the workspace initially had no loaded environment file. A subsequent check found the local values, and a fresh Next.js process loaded them. | Local `/sign-in` returned HTTP 200 and rendered the email and password form. The check did not authenticate a user. [Account route](../app/[account]/page.tsx) |
+| A populated example environment file was staged for the first push. | The scan caught the candidate before the commit. Codex reset the example to empty credential fields, retained the ignored local configuration and rescanned the staged files. | The 53-file scan passed before the initial commit. [Template](../.env.example) · [Git history](GIT_HISTORY.md) |
+| A Next.js icon appeared in the browser tab, as reported by the user. | Codex added first-party favicon, PNG and Apple touch icons through App Router conventions. | The production build emitted ProofLoop icon links and the change was pushed. The connected deployment’s icon was not independently observed. [Icon commit](GIT_HISTORY.md) |
