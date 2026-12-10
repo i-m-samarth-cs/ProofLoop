@@ -1,5 +1,3 @@
-<img width="635" height="1030" alt="image" src="https://github.com/user-attachments/assets/b944f885-a3c7-452c-bdae-f5234a77e03b" /># ProofLoop
-
 **Because promises shouldn’t disappear.**
 
 ProofLoop is a personal workspace for tracking refunds, payments, warranties, repairs and everyday commitments. It keeps the original promise, supporting records, verified outcomes and follow-up attempts together in one case.
