@@ -88,34 +88,10 @@ An approval email can support a claim or flag a discrepancy. A payment affects t
 
 Signed-in case reads are scoped to the owner. The database rejects changes to the original case and previously saved event history. Optional external extraction requires explicit consent, runs through a server endpoint and validates suggestions against the source text. A SHA-256 hash helps check whether bytes match a recorded version. It cannot establish who created the original file.
 
-## Deploy to Vercel
-
-Import the GitHub repository into Vercel, or link the local checkout to your existing project:
-
-```sh
-vercel login
-vercel link
-vercel deploy --prod
-```
-
-Set the production environment variables in Vercel before deploying. Configure Supabase with the production Site URL and both callback URLs, then verify the refund demo, sign-in and account recovery against the deployed domain. See the [deployment and security guide](docs/deployment.md) for the full checklist.
-
-## Verification
-
-```sh
-npm run typecheck
-npm run lint
-npm test
-npm run build
-npx playwright install chromium
-npm run e2e
-```
-
-The automated checks cover source extraction, invalid uploads, deadline arithmetic, transaction deduplication, PDF generation, demo capture and reset, and viewport widths from 360 to 1920 pixels. The Groq test mocks the provider response and checks consent and source validation.
 
 ## Current scope
 
-The demo and text-based case workflow are implemented. Private binary file storage, OCR, collaboration, scheduled reminders and localization remain on the roadmap. See [implementation progress](PROGRESS.md) for verification notes and remaining release work.
+The demo and text-based case workflow are implemented. Private binary file storage, OCR, collaboration, scheduled reminders and localization remain on the roadmap.
 
 ## Project documentation
 
